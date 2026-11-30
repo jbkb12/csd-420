@@ -1,0 +1,30 @@
+/*
+ * Justin Bradley
+ * CSD 420 Module 7.2 Programming Assignment
+ * November 29, 2026
+ * External style sheet for BradleyCircleStyles.java
+ */
+
+/* Style class: white fill with a black outline */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+
+/* Style class: black border around the pane that holds the first circle */
+.border {
+    -fx-border-color: black;
+    -fx-border-width: 5;
+}
+
+/* ID: red circle */
+#redcircle {
+    -fx-fill: red;
+    -fx-stroke: red;
+}
+
+/* ID: green circle */
+#greencircle {
+    -fx-fill: green;
+    -fx-stroke: green;
+}
